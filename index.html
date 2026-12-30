@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-download="release" data-repository="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fishing Inversion — A fishing horror game for Windows</title>
+  <meta name="description" content="Two fish, a cooler of beer and a lake full of tiny humans. Watch the trailer and download Fishing Inversion, a free, single-player fishing horror game for Windows.">
+  <meta name="theme-color" content="#0c151f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fishing Inversion">
+  <meta property="og:description" content="The fish have rods. The humans have a problem. Play a free fishing horror game for Windows.">
+  <meta property="og:image" content="assets/share.jpg">
+  <meta property="og:image:alt" content="Two grinning fish drop a hook toward a terrified swimmer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/deepbite.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="store.js"></script>
+</head>
+<body>
+  <a class="skip" href="#game">Skip to game</a>
+  <svg aria-hidden="true" focusable="false" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.2 4.9a5.6 5.6 0 0 0-7.9 0l-.3.4-.4-.4a5.6 5.6 0 0 0-7.9 7.9l8.3 8.1 8.2-8.1a5.6 5.6 0 0 0 0-7.9Z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.35 10 3.1v8.25H1Zm10.5-1.5L23 1.25v10.1H11.5ZM1 12.75h9V21L1 19.7Zm10.5 0H23v10.1l-11.5-1.64Z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.5 4a1.2 1.2 0 0 1 1.8-1l13.1 8a1.2 1.2 0 0 1 0 2l-13.1 8a1.2 1.2 0 0 1-1.8-1Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5ZM14 4h5v16h-5Z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm12.5-.3a5 5 0 0 1 0 6.6M18.5 5a9.7 9.7 0 0 1 0 14"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm13 1 5 5m0-5-5 5"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-unfull" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m-6 16v-5H4m16 0h-5v5"/></symbol>
+    <symbol id="i-player" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4.6 20v-1a7.4 6 0 0 1 14.8 0v1Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.3-5.3 13.7 0 19 5.3-5.3 5.3-13.7 0-19Z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h3l2.2-3h7.6L18 7h3a1 1 0 0 1 1 1v11H2V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="12.5" r="3.6"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 7q2 2 5 0t5 0 5 0 5 0M2 12q2 2 5 0t5 0 5 0 5 0M2 17q2 2 5 0t5 0 5 0 5 0"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#overview" aria-label="Deepbite home">
+        <img src="assets/deepbite.svg" width="46" height="36" alt="">DEEPBITE
+      </a>
+      <nav id="nav" aria-label="Game page">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#about">About</a>
+        <a href="#how-to-play">How to play</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button id="ambience" class="ambience" type="button" aria-pressed="false" aria-label="Lake sounds" title="Toggle lake sounds">
+        <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>Lake sounds</span><span class="switch" aria-hidden="true"></span>
+      </button>
+      <audio id="lake-audio" src="assets/lake.m4a" loop preload="none"></audio>
+      <button type="button" id="menu-button" class="square" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="overview" id="overview" aria-labelledby="game">
+      <div class="wrap">
+        <div class="title-row">
+          <h1 id="game" tabindex="-1">Fishing Inversion</h1>
+          <div class="tools">
+            <button type="button" class="utility" id="wish" aria-pressed="false" aria-label="Add to wishlist" title="Save on this device">
+              <svg><use href="#i-heart"/></svg><span>Add to wishlist</span>
+            </button>
+            <button type="button" class="utility" id="share" aria-label="Share game" title="Share game">
+              <svg><use href="#i-share"/></svg><span>Share</span>
+            </button>
+          </div>
+        </div>
+        <div class="showcase">
+          <section id="gallery" class="gallery" aria-label="Game trailer and screenshots" aria-roledescription="carousel">
+            <div class="stage">
+              <div id="player" class="player">
+                <video id="film" playsinline controls preload="none" poster="assets/trailer-poster.webp" aria-label="Fishing Inversion gameplay trailer" aria-describedby="trailer-text">
+                  <source src="assets/trailer.mp4" type="video/mp4">
+                  <a href="assets/trailer.mp4">Watch the gameplay trailer</a>
+                </video>
+                <span id="trailer-text" class="visually-hidden">In this gameplay recording, two fish on a dock raise their beers. One casts a life ring, catches a swimmer, poses for the camera and lets her go. More catches unlock fishing spots, rods, lures and new anglers. The video ends at the lighthouse at midnight.</span>
+                <button type="button" class="play-hero" aria-label="Play gameplay trailer" title="Play trailer"><svg><use href="#i-play"/></svg></button>
+                <div class="controls">
+                  <button type="button" id="play" aria-label="Play" title="Play"><svg><use href="#i-play"/></svg></button>
+                  <span class="time"><span id="elapsed">0:00</span> <b>/</b> <span id="duration">0:59</span></span>
+                  <input id="scrub" type="range" min="0" max="58.833333" step="0.1" value="0" aria-label="Seek through trailer" aria-valuetext="0:00 of 0:59">
+                  <button type="button" id="mute" aria-label="Mute" title="Mute"><svg><use href="#i-volume"/></svg></button>
+                  <button type="button" id="full" aria-label="Full screen" title="Full screen"><svg><use href="#i-screen"/></svg></button>
+                </div>
+                <a class="video-fallback" href="assets/trailer.mp4" download hidden>Download the trailer (15.75 MB)</a>
+              </div>
+              <button type="button" id="still" class="still" aria-label="Enlarge screenshot" hidden>
+                <img id="scene" src="assets/thumbs/cast.webp" loading="lazy" alt="">
+                <span class="expand"><svg><use href="#i-screen"/></svg></span>
+              </button>
+            </div>
+            <div class="filmstrip">
+              <button type="button" class="step" data-step="-1" aria-label="Previous media"><svg><use href="#i-left"/></svg></button>
+              <div class="thumbs" role="group" aria-label="Select media">
+                <button type="button" class="thumb" aria-label="Gameplay trailer" aria-current="true"><img src="assets/trailer-poster.webp" alt=""><svg><use href="#i-play"/></svg></button>
+                <button type="button" class="thumb" aria-label="Casting at Mirror Lake"><img src="assets/thumbs/cast.webp" data-full="assets/cast.webp" alt="Morris lines up a cast near the red boathouse."></button>
+                <button type="button" class="thumb" aria-label="Below the surface"><img src="assets/thumbs/underwater.webp" data-full="assets/underwater.webp" alt="Rose reaches up for a life ring in the dark water."></button>
+                <button type="button" class="thumb" aria-label="A catch at Cider Bend"><img src="assets/thumbs/harvest.webp" data-full="assets/harvest.webp" alt="Basil reels in a tiny man against a backdrop of autumn leaves."></button>
+                <button type="button" class="thumb" aria-label="Pose for the camera"><img src="assets/thumbs/camera.webp" data-full="assets/camera.webp" alt="Mabel holds her catch up for a photograph in the snow."></button>
+                <button type="button" class="thumb" aria-label="Midnight at Last Light"><img src="assets/thumbs/midnight.webp" data-full="assets/midnight.webp" alt="Ember raises a beer with her friend under the lighthouse beam."></button>
+                <button type="button" class="thumb" aria-label="Keep or release"><img src="assets/thumbs/portrait.webp" data-full="assets/portrait.webp" alt="The photo album shows Rose's weight, length and a choice to keep or release her."></button>
+                <button type="button" class="thumb" aria-label="The one that got away"><img src="assets/thumbs/swim.webp" data-full="assets/swim.webp" alt="Rose surfaces beside the dock after being released."></button>
+              </div>
+              <button type="button" class="step" data-step="1" aria-label="Next media"><svg><use href="#i-right"/></svg></button>
+            </div>
+            <span class="visually-hidden" role="status" id="gallery-status"></span>
+          </section>
+          <section class="product" aria-label="Get Fishing Inversion">
+            <img class="capsule" src="assets/capsule.webp" width="1080" height="504" alt="Fishing Inversion. A toothy pair of fish dangle a hook above a swimming human.">
+            <div class="summary">
+              <p>Two fish, a cooler of beer, and a lake full of tiny humans. Reel them in, pose for a photo, and decide who gets to swim home.</p>
+              <ul class="tags"><li>Fishing</li><li>Horror</li><li>Dark Humor</li><li>Simulation</li></ul>
+              <div class="specs">
+                <span><svg><use href="#i-window"/></svg>Windows 64-bit</span>
+                <span><svg><use href="#i-player"/></svg>Single-player</span>
+              </div>
+              <div class="buy">
+                <div class="price">Free<span>96 MB · ZIP</span></div>
+                <a class="download" href="PUBLISHING.md"><svg><use href="#i-down"/></svg>Download<span> game</span></a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="about" aria-labelledby="about-title">
+        <div class="overview-grid">
+          <div class="story">
+            <h2 id="about-title">About this game</h2>
+            <p>It’s a beautiful morning at Mirror Lake. Your best friend has the camera, the beer is cold, and something in the water is calling for help.</p>
+            <p>Play as a grinning, human-sized fish in this single-player horror fishing game. Cast a life ring, wait for a hand to reach up, then fight the pull without snapping your line. Your buddy takes the trophy shot. You decide whether the swimmer goes back in the lake or into the bucket.</p>
+            <p>Fill your album to unlock four anglers, five rods, and five lures. Both choices earn the same rewards, but the lake remembers who you kept.</p>
+          </div>
+          <div class="features">
+            <h2>Game features</h2>
+            <ul>
+              <li><svg><use href="#i-waves"/></svg>Four lakes to unlock</li>
+              <li><svg><use href="#i-camera"/></svg>12 swimmers to photograph</li>
+              <li><svg><use href="#i-clock"/></svg>60-second Midnight Derby</li>
+              <li><svg><use href="#i-globe"/></svg>Offline play and local saves</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lakes">
+          <h2>Explore the lakes</h2>
+          <div class="lake-grid">
+            <button type="button" class="location" aria-haspopup="dialog">
+              <img src="assets/mirror-lake.webp" loading="lazy" alt="A red boathouse by a sunny green forest">
+              <span class="place"><small>01 &nbsp; / &nbsp; Morning</small>Mirror Lake</span><svg><use href="#i-arrow"/></svg>
+            </button>
+            <button type="button" class="location" aria-haspopup="dialog">
+              <img src="assets/cider-bend.webp" loading="lazy" alt="An old wooden windmill surrounded by orange foliage">
+              <span class="place"><small>02 &nbsp; / &nbsp; Late afternoon</small>Cider Bend</span><svg><use href="#i-arrow"/></svg>
+            </button>
+            <button type="button" class="location" aria-haspopup="dialog">
+              <img src="assets/frostmere.webp" loading="lazy" alt="A train crosses a snowy viaduct above a frozen lake">
+              <span class="place"><small>03 &nbsp; / &nbsp; First snow</small>Frostmere</span><svg><use href="#i-arrow"/></svg>
+            </button>
+            <button type="button" class="location" aria-haspopup="dialog">
+              <img src="assets/last-light.webp" loading="lazy" alt="A striped lighthouse on a moonlit shore">
+              <span class="place"><small>04 &nbsp; / &nbsp; Midnight</small>Last Light</span><svg><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="how-to-play" class="guide" aria-labelledby="guide-title">
+        <h2 id="guide-title">How to play</h2>
+        <ol class="steps">
+          <li>
+            <img src="assets/night-cast.webp" loading="lazy" alt="A red float and ripples in dark water">
+            <h3><span>01</span> Cast your line</h3>
+            <p>Hold <kbd>Space</kbd> or the left mouse button. Drag or use <kbd>A</kbd> and <kbd>D</kbd> to aim inside the moving ring. Release when the meter turns gold.</p>
+          </li>
+          <li>
+            <img src="assets/underwater.webp" loading="lazy" alt="A swimmer grips the life ring lure">
+            <h3><span>02</span> Reel them in</h3>
+            <p>Wait for <strong>HOOK!</strong> Press again and hold to reel. Ease off when the line turns red. Match the <kbd>A</kbd> or <kbd>D</kbd> prompt to counter a pull.</p>
+          </li>
+          <li>
+            <img src="assets/bucket.webp" loading="lazy" alt="A bearded man sits in a small metal bucket">
+            <h3><span>03</span> Keep or release</h3>
+            <p>Hold still for the photo. Check the weight and length, then press <kbd>K</kbd> to keep or <kbd>R</kbd> to release. Three photos open the next lake.</p>
+          </li>
+        </ol>
+        <ul class="shortcuts">
+          <li><kbd>L</kbd> Lakes</li><li><kbd>B</kbd> Tackle box</li><li><kbd>J</kbd> Album</li><li><kbd>M</kbd> Sound</li><li><kbd>F11</kbd> Fullscreen</li><li><kbd>Esc</kbd> Pause</li>
+        </ul>
+      </section>
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>How do I run the game?<svg><use href="#i-plus"/></svg></summary>
+          <p>Download the Windows ZIP, choose <strong>Extract All</strong>, then open <strong>Fishing Inversion.exe</strong> in the extracted folder. Press Enter or click Start fishing. The playable prototype is free and runs offline. You won’t need an account, Blender, or Godot.</p>
+        </details>
+        <details>
+          <summary>Which platforms are supported?<svg><use href="#i-plus"/></svg></summary>
+          <p>This build is for 64-bit Windows PCs with Vulkan graphics support. Use a keyboard or mouse to play. The trailer and screenshots work on phones, too.</p>
+        </details>
+        <details>
+          <summary>Can I play with a friend?<svg><use href="#i-plus"/></svg></summary>
+          <p>It’s a single-player game. You handle the fishing. Your computer-controlled buddy handles the camera and shares a beer on the dock.</p>
+        </details>
+        <details>
+          <summary>What happens when I fill the album?<svg><use href="#i-plus"/></svg></summary>
+          <p>Photograph all 12 swimmers to unlock the Midnight Derby. Open the lake map with <kbd>L</kbd>, pick a lake and press <kbd>X</kbd>. You have 60 seconds of fishing time. Each gram earns a point and a perfect cast adds 75. The clock stops for photos and decisions.</p>
+        </details>
+        <details>
+          <summary>Where are my photos and saves?<svg><use href="#i-plus"/></svg></summary>
+          <p>Each keep or release saves your progress. To find your photos, paste this path into Windows File Explorer.</p>
+          <p><code>%APPDATA%\Godot\app_userdata\Fishing Inversion\lakebook</code></p>
+          <p>Your buddy uses an in-game camera. The game never accesses your webcam.</p>
+        </details>
+        <details>
+          <summary>Is there anything I should know before playing?<svg><use href="#i-plus"/></svg></summary>
+          <p>Expect cartoon horror, frightened swimmers, alcohol, a camera flash, and a lot of sharp teeth. The gameplay trailer also shows the camera flash.</p>
+        </details>
+        <div class="bottom-cta">
+          <div><h3>Fishing Inversion</h3><span>Free prototype &nbsp;·&nbsp; Windows 64-bit &nbsp;·&nbsp; 96 MB</span></div>
+          <a class="download" href="PUBLISHING.md"><svg><use href="#i-down"/></svg>Download game</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#overview" aria-label="Deepbite home"><img src="assets/deepbite.svg" width="38" height="30" loading="lazy" alt="">DEEPBITE</a>
+      <span>Fishing Inversion &nbsp;·&nbsp; Made with Blender and Godot</span>
+      <a href="#overview">Back to top<svg><use href="#i-top"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="picture" aria-label="Screenshot viewer">
+    <div class="picture-body">
+      <img alt="" id="big-image" src="assets/thumbs/cast.webp" loading="lazy">
+      <button class="close" type="button" aria-label="Close screenshot"><svg><use href="#i-close"/></svg></button>
+      <div class="picture-info">
+        <button type="button" data-step="-1" aria-label="Previous screenshot"><svg><use href="#i-left"/></svg></button>
+        <span id="caption" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next screenshot"><svg><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="spot" aria-labelledby="lake-title">
+    <div class="spot-body">
+      <img id="lake-photo" src="assets/trailer-poster.webp" loading="lazy" alt="">
+      <button class="close" type="button" aria-label="Close lake guide"><svg><use href="#i-close"/></svg></button>
+      <div class="spot-copy" aria-live="polite">
+        <div class="eyebrow" id="lake-number"></div>
+        <h3 id="lake-title">Mirror Lake</h3>
+        <p id="lake-note"></p>
+        <div class="angler"><strong id="lake-angler"></strong><span id="lake-species"></span></div>
+        <p id="lake-quote"></p>
+        <div class="next-spot"><span id="lake-gate"></span><button id="lake-next" type="button">Next lake<svg><use href="#i-right"/></svg></button></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="share-modal" aria-labelledby="share-title">
+    <div class="share-body">
+      <button class="close" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+      <h3 id="share-title">Share Fishing Inversion</h3>
+      <p id="share-note">Send the game page to a fishing buddy.</p>
+      <div id="copybar"><input id="share-url" aria-label="Game page link" type="text" readonly><button id="copy" type="button">Copy link</button></div>
+    </div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
